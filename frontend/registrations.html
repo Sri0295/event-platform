@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Event Registrations | EventFlow</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            background: #f7f7fc;
+        }
+
+        .page {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .back-btn {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: #6654e8;
+            text-decoration: none;
+        }
+
+        .registration-card {
+            background: white;
+            padding: 25px;
+            border-radius: 14px;
+            border: 1px solid #e8e7ef;
+            margin-top: 20px;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 18px;
+            margin-top: 25px;
+        }
+
+        .stat-card {
+            background: white;
+            padding: 22px;
+            border-radius: 12px;
+            border: 1px solid #e8e7ef;
+        }
+
+        .stat-card h3 {
+            color: #77768b;
+            font-size: 14px;
+        }
+
+        .stat-card p {
+            font-size: 28px;
+            font-weight: bold;
+            color: #6654e8;
+            margin-top: 10px;
+        }
+
+        .table-container {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th,
+        td {
+            padding: 14px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+
+        th {
+            background: #f7f7fc;
+            color: #555;
+        }
+
+        #message {
+            margin-top: 15px;
+            color: #d33;
+        }
+
+        @media(max-width: 600px) {
+            .registration-card {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="page">
+
+        <a href="events.html" class="back-btn">
+            ← Back to Events
+        </a>
+
+        <h1 id="event-title">Loading event...</h1>
+
+        <div class="stats">
+
+            <div class="stat-card">
+                <h3>Total Registrations</h3>
+                <p id="total-registrations">0</p>
+            </div>
+
+        </div>
+
+        <section class="registration-card">
+
+            <h2>Registered Participants</h2>
+            <button id="export-btn">
+                Export Participants CSV
+            </button>
+
+            <p id="message">Loading registrations...</p>
+
+            <div class="table-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Participant</th>
+                            <th>Email</th>
+                            <th>Phone</th>
+                            <th>Registration Date</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="registration-list">
+                    </tbody>
+                </table>
+
+            </div>
+
+
+
+        </section>
+
+    </main>
+
+    <script src="registrations.js"></script>
+
+</body>
+
+</html>

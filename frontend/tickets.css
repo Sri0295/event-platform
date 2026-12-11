@@ -1,0 +1,175 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6fb;
+    color: #222;
+}
+
+.header {
+    background: #252b48;
+    color: white;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header a {
+    color: white;
+    text-decoration: none;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+.page-heading {
+    margin-bottom: 25px;
+}
+
+.page-heading h1 {
+    color: #252b48;
+    margin-bottom: 8px;
+}
+
+.page-heading p {
+    color: #666;
+}
+
+.ticket-section,
+.ticket-list-section {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+}
+
+.ticket-section h2,
+.ticket-list-section h2 {
+    color: #252b48;
+    margin-bottom: 20px;
+}
+
+#form-heading {
+    margin-bottom: 20px;
+    color: #444;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.form-group textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #5367d5;
+}
+
+button {
+    padding: 12px 20px;
+    background: #5367d5;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-right: 8px;
+}
+
+button:hover {
+    background: #3e50b5;
+}
+
+button:disabled {
+    background: #999;
+    cursor: not-allowed;
+}
+
+#cancel-edit {
+    background: #777;
+}
+
+.ticket-card {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 18px;
+    margin-bottom: 15px;
+}
+
+.ticket-card h3 {
+    color: #252b48;
+    margin-bottom: 10px;
+}
+
+.ticket-card p {
+    margin-bottom: 8px;
+    color: #555;
+}
+
+.ticket-actions {
+    margin-top: 15px;
+}
+
+.edit-btn {
+    background: #e69b28;
+}
+
+.delete-btn {
+    background: #d64545;
+}
+
+#message {
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+.success-message {
+    color: green;
+}
+
+.error-message {
+    color: #d32f2f;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 12px;
+    }
+
+    .ticket-section,
+    .ticket-list-section {
+        padding: 18px;
+    }
+}

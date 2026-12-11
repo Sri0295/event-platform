@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Registration</title>
+    <link rel="stylesheet" href="register.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h2>EventFlow</h2>
+        <a href="events.html">Back to Events</a>
+    </header>
+
+    <main class="registration-container">
+
+        <section class="event-info">
+            <h1 id="event-title">Loading event...</h1>
+            <p id="event-description"></p>
+        </section>
+
+        <section class="registration-card">
+            <h2 id="form-title">Registration Form</h2>
+            <p id="form-description"></p>
+
+            <form id="registration-form">
+
+                <div id="dynamic-fields"></div>
+
+                <div class="form-group">
+                    <label for="ticket">Select Ticket</label>
+                    <select id="ticket" required>
+                        <option value="">Loading tickets...</option>
+                    </select>
+                </div>
+
+                <button type="submit" id="register-btn">
+                    Register Now
+                </button>
+
+                <p id="message"></p>
+
+            </form>
+        </section>
+
+    </main>
+
+    <script src="register.js"></script>
+</body>
+
+</html>

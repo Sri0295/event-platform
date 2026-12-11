@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6fb;
+    color: #222;
+}
+
+.header {
+    background: #252b48;
+    color: white;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header a {
+    color: white;
+    text-decoration: none;
+}
+
+.registration-container {
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.event-info {
+    margin-bottom: 25px;
+}
+
+.event-info h1 {
+    color: #252b48;
+    margin-bottom: 10px;
+}
+
+.event-info p,
+#form-description {
+    color: #666;
+    line-height: 1.6;
+}
+
+.registration-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+.registration-card h2 {
+    color: #252b48;
+    margin-bottom: 10px;
+}
+
+#form-description {
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.form-group textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #5367d5;
+}
+
+.choice-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 10px 0;
+}
+
+.choice-option input {
+    width: auto;
+}
+
+#register-btn {
+    width: 100%;
+    padding: 14px;
+    background: #5367d5;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#register-btn:hover {
+    background: #3e50b5;
+}
+
+#register-btn:disabled {
+    background: #999;
+    cursor: not-allowed;
+}
+
+#message {
+    margin-top: 18px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.success-message {
+    color: green;
+}
+
+.error-message {
+    color: #d32f2f;
+}
+
+@media (max-width: 600px) {
+    .registration-container {
+        margin: 20px auto;
+        padding: 12px;
+    }
+
+    .registration-card {
+        padding: 20px;
+    }
+}

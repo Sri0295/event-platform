@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Event | EventFlow</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            background: #f7f7fc;
+        }
+
+        .page {
+            max-width: 850px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .form-card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #e8e7ef;
+        }
+
+        h1 {
+            font-size: 27px;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            color: #85849a;
+            margin-bottom: 25px;
+            font-size: 14px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            font-weight: 600;
+            font-size: 14px;
+            margin-bottom: 8px;
+        }
+
+        input,
+        textarea,
+        select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 7px;
+            font-size: 14px;
+            box-sizing: border-box;
+            font-family: inherit;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 110px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+        }
+
+        .submit-btn {
+            background: #6654e8;
+            color: white;
+            border: none;
+            padding: 13px 22px;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .cancel-btn {
+            background: white;
+            border: 1px solid #ddd;
+            padding: 13px 22px;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-left: 10px;
+        }
+
+        .message {
+            margin-bottom: 18px;
+            font-size: 14px;
+        }
+
+        @media(max-width: 600px) {
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .form-card {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="page">
+
+        <div class="form-card">
+
+            <h1 id="formTitle">Create Event</h1>
+
+            <p class="subtitle">
+                Enter the details below to create your event.
+            </p>
+
+            <div id="message" class="message"></div>
+
+            <form id="eventForm">
+
+                <div class="form-group">
+                    <label for="title">Event Title *</label>
+                    <input type="text" id="title" required placeholder="Enter event title">
+                </div>
+
+                <div class="form-group">
+                    <label for="description">Description *</label>
+                    <textarea id="description" required placeholder="Describe your event"></textarea>
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="event_type">Event Type *</label>
+                        <select id="event_type" required>
+                            <option value="offline">Offline</option>
+                            <option value="online">Online</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="location">Location</label>
+                        <input type="text" id="location" placeholder="Enter event location">
+                    </div>
+
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="start_date">Start Date & Time *</label>
+                        <input type="datetime-local" id="start_date" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="end_date">End Date & Time *</label>
+                        <input type="datetime-local" id="end_date" required>
+                    </div>
+
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="organizer_name">Organizer Name *</label>
+                        <input type="text" id="organizer_name" required placeholder="Enter organizer name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contact_email">Contact Email *</label>
+                        <input type="email" id="contact_email" required placeholder="Enter contact email">
+                    </div>
+
+                </div>
+
+                <button type="submit" class="submit-btn" id="submitBtn">
+                    Create Event
+                </button>
+
+                <button type="button" class="cancel-btn" onclick="location.href='events.html'">
+                    Cancel
+                </button>
+
+            </form>
+
+        </div>
+
+    </main>
+
+    <script src="create-event.js"></script>
+
+</body>
+
+</html>

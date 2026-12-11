@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page Builder | EventFlow</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            background: #f7f7fc;
+        }
+
+        .builder {
+            max-width: 900px;
+            margin: 35px auto;
+            padding: 20px;
+        }
+
+        .builder-card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 16px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 7px;
+            font-weight: 600;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 11px;
+            border: 1px solid #ddd;
+            border-radius: 7px;
+            font: inherit;
+        }
+
+        textarea {
+            min-height: 85px;
+            resize: vertical;
+        }
+
+        .actions {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        button {
+            padding: 12px 20px;
+            border: none;
+            border-radius: 7px;
+            background: #6654e8;
+            color: white;
+            cursor: pointer;
+        }
+
+        #message {
+            margin-top: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="builder">
+
+        <h1>Landing Page Builder</h1>
+        <p>Edit your event's public landing page.</p>
+
+        <section class="builder-card">
+            <h2>Page Content</h2>
+
+            <div class="form-group">
+                <label>Heading</label>
+                <input id="heading" type="text">
+            </div>
+
+            <div class="form-group">
+                <label>Subheading</label>
+                <textarea id="subheading"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>About the Event</label>
+                <textarea id="about"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Event Schedule</label>
+                <textarea id="schedule"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Speakers / Guests</label>
+                <textarea id="speakers"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Sponsors</label>
+                <textarea id="sponsors"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Venue Details</label>
+                <textarea id="venue_details"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>FAQs</label>
+                <textarea id="faqs"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Contact Details</label>
+                <textarea id="contact_details"></textarea>
+            </div>
+        </section>
+
+        <section class="builder-card">
+            <h2>Appearance</h2>
+
+            <div class="form-group">
+                <label>Background Color</label>
+                <input id="background_color" type="color" value="#ffffff">
+            </div>
+
+            <div class="form-group">
+                <label>Text Color</label>
+                <input id="text_color" type="color" value="#000000">
+            </div>
+
+            <div class="form-group">
+                <label>Font Family</label>
+                <select id="font_family">
+                    <option value="Arial">Arial</option>
+                    <option value="Georgia">Georgia</option>
+                    <option value="Verdana">Verdana</option>
+                    <option value="Tahoma">Tahoma</option>
+                    <option value="Trebuchet MS">Trebuchet MS</option>
+                </select>
+            </div>
+        </section>
+
+        <section class="builder-card">
+            <div class="actions">
+                <button id="save-btn">Save Landing Page</button>
+                <button id="preview-btn">Preview Landing Page</button>
+            </div>
+
+            <p id="message"></p>
+        </section>
+
+    </main>
+
+    <script src="landing-page-builder.js"></script>
+
+</body>
+
+</html>

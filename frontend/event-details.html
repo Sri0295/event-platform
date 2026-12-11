@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Event Details | EventFlow</title>
+
+    <link rel="stylesheet" href="style.css">
+
+
+
+    <style>
+        body {
+            background: #f7f7fc;
+        }
+
+        .page {
+            max-width: 950px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .event-card {
+            background: white;
+            border-radius: 14px;
+            overflow: hidden;
+            border: 1px solid #e8e7ef;
+        }
+
+        .banner {
+            background: linear-gradient(120deg, #6654e8, #a99cff);
+            color: white;
+            padding: 65px 35px;
+            text-align: center;
+        }
+
+        .banner h1 {
+            font-size: 32px;
+            margin-bottom: 12px;
+        }
+
+        .banner p {
+            opacity: 0.9;
+        }
+
+        .content {
+            padding: 30px;
+        }
+
+        .section {
+            margin-bottom: 28px;
+        }
+
+        .section h2 {
+            font-size: 19px;
+            margin-bottom: 12px;
+        }
+
+        .section p {
+            color: #77768b;
+            line-height: 1.7;
+        }
+
+        .details-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+        }
+
+        .detail-item {
+            background: #f7f7fc;
+            padding: 16px;
+            border-radius: 9px;
+        }
+
+        .detail-item strong {
+            display: block;
+            font-size: 13px;
+            margin-bottom: 8px;
+        }
+
+        .detail-item span {
+            color: #77768b;
+            font-size: 14px;
+        }
+
+        .register-btn {
+            background: #6654e8;
+            color: white;
+            border: none;
+            padding: 14px 25px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 15px;
+        }
+
+        .event-actions {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .manage-tickets-btn {
+            background: #242238;
+            color: white;
+            border: none;
+            padding: 14px 25px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 15px;
+            text-decoration: none;
+        }
+
+        .back-btn {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: #6654e8;
+            text-decoration: none;
+        }
+
+        .error {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            color: #d33;
+        }
+
+        @media(max-width: 600px) {
+            .details-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .banner h1 {
+                font-size: 24px;
+            }
+
+            .content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="page">
+
+        <a href="events.html" class="back-btn">
+            ← Back to Home
+        </a>
+
+        <div id="eventContainer">
+            <p>Loading event details...</p>
+        </div>
+
+        <button id="publish-btn">Publish Event</button>
+
+    </main>
+
+    <script src="event-details.js"></script>
+
+</body>
+
+</html>
